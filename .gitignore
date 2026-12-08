@@ -1,0 +1,24 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data (downloadable via scripts/download_data.py)
+data/raw/
+data/processed/
+
+# Generated results (regenerate via scripts/)
+results/predictions/*.joblib
+results/predictions/*.npz
+results/tables/*.csv
+results/figures/*.png
+demo/*.json
+demo/*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Out-File -Encoding utf8 .gitignore

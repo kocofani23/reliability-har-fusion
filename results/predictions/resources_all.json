@@ -1,0 +1,42 @@
+{
+  "reliability_fusion": {
+    "system": "reliability_fusion",
+    "n_windows": 2947,
+    "mean_ms_total": 344.808333242933,
+    "p50_ms_total": 343.3229001238942,
+    "p95_ms_total": 352.4759895168245,
+    "mean_ms_per_window": 0.1170031670318741,
+    "peak_ram_mb": 18.1021671295166,
+    "model_size_mb": 0.0077915191650390625
+  },
+  "unimodal_acc": {
+    "system": "unimodal_acc",
+    "n_windows": 2947,
+    "mean_ms_total": 1.519733729461829,
+    "p50_ms_total": 1.5192003920674324,
+    "p95_ms_total": 1.6094701364636421,
+    "mean_ms_per_window": 0.000515688404975171,
+    "peak_ram_mb": 0.7414512634277344,
+    "model_size_mb": 0.0036783218383789062
+  },
+  "unimodal_gyr": {
+    "system": "unimodal_gyr",
+    "n_windows": 2947,
+    "mean_ms_total": 1.6753667344649632,
+    "p50_ms_total": 1.597200520336628,
+    "p95_ms_total": 1.865760050714016,
+    "mean_ms_per_window": 0.0005684990615761667,
+    "peak_ram_mb": 0.7414951324462891,
+    "model_size_mb": 0.0036783218383789062
+  },
+  "early_fusion": {
+    "system": "early_fusion",
+    "n_windows": 2947,
+    "mean_ms_total": 2.301733319958051,
+    "p50_ms_total": 2.25249957293272,
+    "p95_ms_total": 2.422870136797428,
+    "mean_ms_per_window": 0.0007810428639151853,
+    "peak_ram_mb": 1.3148326873779297,
+    "model_size_mb": 0.006028175354003906
+  }
+}
